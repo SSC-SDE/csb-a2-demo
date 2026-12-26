@@ -1,0 +1,1 @@
+{"blob_id":"2998d5cb360492c303447c7c78546fbba7d1ebea","commit":"6aa4b5147a7d8fa346cbd0964418a40433029e86","end_line":10,"evidence_id":"lld-evidence-3aa00b8905b30abe6499bfbe0332d8c840fba15aabdf964be99263277c08ecb6","path":"src/lib.rs","start_line":8,"text":"    pub fn place_order(&self, amount: u64) -> bool {\n        self.process_payment(amount)\n    }","truncated":false}

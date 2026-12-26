@@ -1,0 +1,1 @@
+{"blob_id":"2998d5cb360492c303447c7c78546fbba7d1ebea","commit":"6aa4b5147a7d8fa346cbd0964418a40433029e86","end_line":6,"evidence_id":"lld-evidence-8a6b180a88bbf8b8bd403b81995881794d31d562d26211e41944830a9be02fd9","path":"src/lib.rs","start_line":4,"text":"    pub fn new() -> Self {\n        Self\n    }","truncated":false}

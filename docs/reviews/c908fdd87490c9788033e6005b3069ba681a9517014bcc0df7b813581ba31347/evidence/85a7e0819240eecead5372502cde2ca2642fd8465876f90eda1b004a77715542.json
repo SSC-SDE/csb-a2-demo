@@ -1,0 +1,1 @@
+{"blob_id":"4866dd3401855d840d50a4ec76e9d765689f4b65","commit":"cdada5704d9fe903398d4354b50bb13cbad6c258","end_line":12,"evidence_id":"evidence-3154cfa4b71236031a1b231ab2ea28f44f051b48d8a8612da1090179aaedaf82","path":"src/lib.rs","start_line":10,"text":"    pub fn new(gateway: G) -> Self {\n        Self { gateway }\n    }","truncated":false}

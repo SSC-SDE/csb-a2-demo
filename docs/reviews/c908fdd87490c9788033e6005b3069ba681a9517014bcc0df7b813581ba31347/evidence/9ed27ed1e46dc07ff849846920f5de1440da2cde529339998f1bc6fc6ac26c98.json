@@ -1,0 +1,1 @@
+{"blob_id":"4866dd3401855d840d50a4ec76e9d765689f4b65","commit":"cdada5704d9fe903398d4354b50bb13cbad6c258","end_line":16,"evidence_id":"lld-evidence-5088673fdfa40f8e76fbd18d86ca5e22ee20cf391d3e42275dc1309dcf5b4c1b","path":"src/lib.rs","start_line":16,"text":"            return false;","truncated":false}

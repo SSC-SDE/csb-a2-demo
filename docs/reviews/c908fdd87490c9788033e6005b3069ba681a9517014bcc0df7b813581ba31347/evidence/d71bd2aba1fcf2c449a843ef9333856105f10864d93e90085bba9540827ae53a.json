@@ -1,0 +1,1 @@
+{"blob_id":"2998d5cb360492c303447c7c78546fbba7d1ebea","commit":"6aa4b5147a7d8fa346cbd0964418a40433029e86","end_line":1,"evidence_id":"evidence-de19e3888a01a079d24484f3e91bc293f4e9b9dcab8279ba07a397b0e0b0c95e","path":"src/lib.rs","start_line":1,"text":"pub struct OrderService;","truncated":false}

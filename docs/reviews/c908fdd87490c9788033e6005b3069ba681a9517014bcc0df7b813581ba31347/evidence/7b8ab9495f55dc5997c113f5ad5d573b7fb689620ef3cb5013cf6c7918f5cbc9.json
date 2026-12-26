@@ -1,0 +1,1 @@
+{"blob_id":"4866dd3401855d840d50a4ec76e9d765689f4b65","commit":"cdada5704d9fe903398d4354b50bb13cbad6c258","end_line":2,"evidence_id":"lld-evidence-3e98d4052e8117dcf544004a3a5111b581bcb00462eaf10985a1a5a95a8fdc8c","path":"src/lib.rs","start_line":2,"text":"    fn charge(&self, amount: u64) -> bool;","truncated":false}

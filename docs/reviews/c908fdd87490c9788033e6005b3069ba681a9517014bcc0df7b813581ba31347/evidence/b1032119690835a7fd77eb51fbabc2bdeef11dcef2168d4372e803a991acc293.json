@@ -1,0 +1,1 @@
+{"blob_id":"2998d5cb360492c303447c7c78546fbba7d1ebea","commit":"6aa4b5147a7d8fa346cbd0964418a40433029e86","end_line":14,"evidence_id":"lld-evidence-6d826a46cabcdeaf23b522628939a4cbac7629fffc71b69de55555e744fbf830","path":"src/lib.rs","start_line":12,"text":"    fn process_payment(&self, amount: u64) -> bool {\n        amount > 0\n    }","truncated":false}

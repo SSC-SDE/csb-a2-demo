@@ -1,0 +1,1 @@
+{"blob_id":"2998d5cb360492c303447c7c78546fbba7d1ebea","commit":"6aa4b5147a7d8fa346cbd0964418a40433029e86","end_line":9,"evidence_id":"lld-evidence-8cd6dfb8f02ba7c712baed174f62729781f456d458cedd3776a1c0928df85a17","path":"src/lib.rs","start_line":9,"text":"        self.process_payment(amount)","truncated":false}

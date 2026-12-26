@@ -1,0 +1,1 @@
+{"blob_id":"2998d5cb360492c303447c7c78546fbba7d1ebea","commit":"6aa4b5147a7d8fa346cbd0964418a40433029e86","end_line":8,"evidence_id":"lld-evidence-ee9d984e7cf9937f2e087f1469ddcdfc8a49f486d93a13a0ea54d84b4e1849b4","path":"src/lib.rs","start_line":8,"text":"    pub fn place_order(&self, amount: u64) -> bool {","truncated":false}

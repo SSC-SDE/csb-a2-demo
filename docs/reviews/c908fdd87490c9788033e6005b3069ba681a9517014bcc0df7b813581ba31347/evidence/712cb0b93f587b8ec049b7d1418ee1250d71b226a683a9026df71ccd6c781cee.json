@@ -1,0 +1,1 @@
+{"blob_id":"4866dd3401855d840d50a4ec76e9d765689f4b65","commit":"cdada5704d9fe903398d4354b50bb13cbad6c258","end_line":3,"evidence_id":"lld-evidence-52104133aa50c6ae202ff3d7f417e88fa8d04997e5202e162b18e681230268ad","path":"src/lib.rs","start_line":1,"text":"pub trait PaymentGateway {\n    fn charge(&self, amount: u64) -> bool;\n}","truncated":false}

@@ -1,0 +1,1 @@
+{"blob_id":"4866dd3401855d840d50a4ec76e9d765689f4b65","commit":"cdada5704d9fe903398d4354b50bb13cbad6c258","end_line":7,"evidence_id":"lld-evidence-d120011931c8815782460d090f5063da024b2afec874ad74c6cc006c37f37f88","path":"src/lib.rs","start_line":5,"text":"pub struct OrderService<G> {\n    gateway: G,\n}","truncated":false}

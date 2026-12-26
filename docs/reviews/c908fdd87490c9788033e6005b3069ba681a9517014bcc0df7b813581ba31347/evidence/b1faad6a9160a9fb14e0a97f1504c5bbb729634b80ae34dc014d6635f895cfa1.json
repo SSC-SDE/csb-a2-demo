@@ -1,0 +1,1 @@
+{"blob_id":"4866dd3401855d840d50a4ec76e9d765689f4b65","commit":"cdada5704d9fe903398d4354b50bb13cbad6c258","end_line":18,"evidence_id":"lld-evidence-5fc1b3685cc1410cbbf595214579686625406033ed3541850cf24c95bd15d4aa","path":"src/lib.rs","start_line":18,"text":"        self.gateway.charge(amount)","truncated":false}
